@@ -218,6 +218,25 @@ footer { padding-block: 28px; border-top: 1px solid var(--line); color: var(--mu
     <div class="projects">
       <article class="project">
         <div>
+          <div class="kind"><span class="label">Data &amp; AI project · 2026</span></div>
+          <h3>ZamGrid &amp; Mineral Intel</h3>
+          <p class="summary">An analytical warehouse, drought-stress forecaster, and natural-language SQL API built on 60 years of Zambia energy and mining indicators.</p>
+          <div class="links">
+            <a href="https://github.com/john-chola/zambia-energy-project" target="_blank" rel="noopener">Source code ↗</a>
+          </div>
+        </div>
+        <div>
+          <ul class="features">
+            <li>Validates 1,452 rows across 41 indicators and loads a star schema into DuckDB</li>
+            <li>Projects baseline vs. drought-stress scenarios into a forecast table</li>
+            <li>Exposes read-only SQL queries and a browser dashboard via FastAPI</li>
+            <li>Blocks mutating SQL statements and verifies pipeline logic with pytest and GitHub Actions</li>
+          </ul>
+          <div class="stack"><span>Python</span><span>DuckDB</span><span>FastAPI</span><span>Pandas</span><span>Pytest</span><span>GitHub Actions</span></div>
+        </div>
+      </article>
+      <article class="project">
+        <div>
           <div class="kind"><span class="label">Final year project · 2026</span></div>
           <h3>ZamMarket</h3>
           <p class="summary">A progressive web app that connects charcoal sellers and buyers in Lusaka neighbourhoods. Sellers list by voice, buyers find trusted sellers nearby.</p>
@@ -388,8 +407,8 @@ footer { padding-block: 28px; border-top: 1px solid var(--line); color: var(--mu
       <div class="skill-row"><span class="label">Languages</span><div>JavaScript · TypeScript · Python · Java · Kotlin · HTML · CSS</div></div>
       <div class="skill-row"><span class="label">Frontend</span><div>React · Redux Toolkit · Vite · Progressive Web Apps</div></div>
       <div class="skill-row"><span class="label">Mobile</span><div>Android (Kotlin, Jetpack Compose, Room) · React Native (Expo)</div></div>
-      <div class="skill-row"><span class="label">Backend</span><div>Node.js · Express · Django REST Framework · Socket.io</div></div>
-      <div class="skill-row"><span class="label">Databases</span><div>MongoDB Atlas · PostgreSQL (Supabase) · SQLite</div></div>
+      <div class="skill-row"><span class="label">Backend</span><div>Node.js · Express · Django REST Framework . FastAPI · Socket.io</div></div>
+      <div class="skill-row"><span class="label">Databases</span><div>MongoDB Atlas · PostgreSQL (Supabase) . DuckDB · SQLite</div></div>
       <div class="skill-row"><span class="label">Tools</span><div>Git · GitHub Actions · VS Code · Android Studio · Jest · Vercel · Render</div></div>
     </div>
   </div>
